@@ -39,7 +39,7 @@ class HelpdeskTicket(models.Model):
                 ticket.team_id = ticket.user_id.helpdesk_team_ids[0]
 
     @api.model
-    def _read_group_stage_ids(self, stages, domain):
+    def _read_group_stage_ids(self, stages, domain, order=None):
         """Show always the stages without team, or stages of the default team."""
         search_domain = [
             "|",

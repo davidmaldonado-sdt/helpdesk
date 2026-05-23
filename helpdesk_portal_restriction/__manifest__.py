@@ -13,7 +13,5 @@
     "depends": [
         "helpdesk_mgmt",
     ],
-    "data": [
-        "views/res_partner.xml",
-    ],
+    "data": [],
 }
